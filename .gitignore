@@ -1,0 +1,11 @@
+# Godot 缓存与导入产物
+godot/.godot/
+
+# 调试截图与临时文件
+godot/_shot.png
+godot/_shot.png.import
+proto/
+_trash/
+
+# 日志
+*.log

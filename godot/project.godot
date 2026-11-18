@@ -1,0 +1,40 @@
+; Engine configuration file.
+; 分光剑影 —— 单机武侠 ARPG（Godot 4.7 版）
+; 由 Web Canvas 原型 v1.6 迁移而来
+
+config_version=5
+
+[application]
+
+config/name="分光剑影"
+config/description="单机武侠 ARPG · 青石村篇"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://icon.svg"
+boot_splash/bg_color=Color(0.109804, 0.137255, 0.0941176, 1)
+boot_splash/show_image=false
+
+[autoload]
+
+GameData="*res://autoload/game_data.gd"
+SceneMan="*res://autoload/scene_manager.gd"
+Sfx="*res://autoload/sfx.gd"
+
+[display]
+
+window/size/viewport_width=1440
+window/size/viewport_height=810
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+
+common/physics_ticks_per_second=60
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.658824, 0.694118, 0.607843, 1)
+textures/canvas_textures/default_texture_filter=1
+2d/snap/snap_2d_transforms_to_pixel=false
