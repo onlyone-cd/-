@@ -1,0 +1,22 @@
+[Unit]
+Description=Yuanlie D1 internal Godot test server
+After=network.target
+
+[Service]
+Type=simple
+User=nobody
+Group=nogroup
+WorkingDirectory=/opt/yuanlie-d1/app
+Environment=HOME=/opt/yuanlie-d1/state
+EnvironmentFile=/opt/yuanlie-d1/state/test.env
+ExecStart=/opt/yuanlie-d1/bin/godot --headless --max-fps 120 --path /opt/yuanlie-d1/app -- --b2-network --b2-world --b2-normal --c1-tutorial --d1-metrics --c3-storage --b0-socket server 38143 /opt/yuanlie-d1/state/assets.json ${YUANLIE_TEST_KEY_A} ${YUANLIE_TEST_KEY_B}
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/yuanlie-d1/state
+PrivateTmp=true
+CPUAccounting=true
+MemoryAccounting=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,786 @@
+{
+  "seed": 20261201,
+  "source": [
+    {
+      "group": "1hs",
+      "line": "11406",
+      "rank": "1",
+      "sources": [
+        [
+          "11406",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hs",
+      "line": "12300",
+      "rank": "1",
+      "sources": [
+        [
+          "12300",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hs",
+      "line": "11406",
+      "rank": "3",
+      "sources": [
+        [
+          "11408",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hs",
+      "line": "10210",
+      "rank": "2",
+      "sources": [
+        [
+          "10211",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hs",
+      "line": "11801",
+      "rank": "2",
+      "sources": [
+        [
+          "11802",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hs",
+      "line": "11501",
+      "rank": "1",
+      "sources": [
+        [
+          "11501",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hs",
+      "line": "10701",
+      "rank": "2",
+      "sources": [
+        [
+          "10702",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hb",
+      "line": "10801",
+      "rank": "4",
+      "sources": [
+        [
+          "10804",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hb",
+      "line": "12300",
+      "rank": "3",
+      "sources": [
+        [
+          "12302",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hb",
+      "line": "11406",
+      "rank": "2",
+      "sources": [
+        [
+          "11407",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hb",
+      "line": "13400",
+      "rank": "2",
+      "sources": [
+        [
+          "13401",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hb",
+      "line": "10401",
+      "rank": "2",
+      "sources": [
+        [
+          "10402",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hb",
+      "line": "61701",
+      "rank": "3",
+      "sources": [
+        [
+          "61703",
+          "1hb,2hb,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "1hb",
+      "line": "11801",
+      "rank": "1",
+      "sources": [
+        [
+          "11801",
+          "1hs,1hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hd",
+      "line": "25510",
+      "rank": "1",
+      "sources": [
+        [
+          "25510",
+          "2hd"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hd",
+      "line": "20601",
+      "rank": "5",
+      "sources": [
+        [
+          "20605",
+          "2hd,2hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hd",
+      "line": "21600",
+      "rank": "3",
+      "sources": [
+        [
+          "21602",
+          "2hd,2hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hd",
+      "line": "20806",
+      "rank": "3",
+      "sources": [
+        [
+          "20808",
+          "2hd,2hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hd",
+      "line": "22900",
+      "rank": "1",
+      "sources": [
+        [
+          "22900",
+          "2hd,2hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hd",
+      "line": "23000",
+      "rank": "2",
+      "sources": [
+        [
+          "23001",
+          "2hd,2hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hd",
+      "line": "21901",
+      "rank": "1",
+      "sources": [
+        [
+          "21901",
+          "2hd,2hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hb",
+      "line": "65400",
+      "rank": "1",
+      "sources": [
+        [
+          "65400",
+          "1hb,2hb,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hb",
+      "line": "63900",
+      "rank": "1",
+      "sources": [
+        [
+          "63900",
+          "1hb,2hb,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hb",
+      "line": "22900",
+      "rank": "2",
+      "sources": [
+        [
+          "22901",
+          "2hd,2hb"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hb",
+      "line": "61801",
+      "rank": "2",
+      "sources": [
+        [
+          "61802",
+          "1hb,2hb,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hb",
+      "line": "62900",
+      "rank": "1",
+      "sources": [
+        [
+          "62900",
+          "1hb,2hb,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hb",
+      "line": "65500",
+      "rank": "1",
+      "sources": [
+        [
+          "65500",
+          "1hb,2hb,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "2hb",
+      "line": "64900",
+      "rank": "2",
+      "sources": [
+        [
+          "64901",
+          "1hb,2hb,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "sta",
+      "line": "52990",
+      "rank": "1",
+      "sources": [
+        [
+          "52990",
+          "1hs,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "sta",
+      "line": "61701",
+      "rank": "2",
+      "sources": [
+        [
+          "61702",
+          "1hb,2hb,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "sta",
+      "line": "52850",
+      "rank": "3",
+      "sources": [
+        [
+          "52852",
+          "1hs,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "sta",
+      "line": "65900",
+      "rank": "2",
+      "sources": [
+        [
+          "65901",
+          "1hb,2hb,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "sta",
+      "line": "52940",
+      "rank": "4",
+      "sources": [
+        [
+          "52943",
+          "1hs,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "sta",
+      "line": "52720",
+      "rank": "1",
+      "sources": [
+        [
+          "52720",
+          "1hs,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "sta",
+      "line": "60801",
+      "rank": "1",
+      "sources": [
+        [
+          "60801",
+          "1hb,2hb,sta"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "dwp",
+      "line": "34400",
+      "rank": "3",
+      "sources": [
+        [
+          "34402",
+          "dwp"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "dwp",
+      "line": "34430",
+      "rank": "1",
+      "sources": [
+        [
+          "34430",
+          "dwp"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "dwp",
+      "line": "33100",
+      "rank": "2",
+      "sources": [
+        [
+          "33101",
+          "dwp"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "dwp",
+      "line": "33320",
+      "rank": "1",
+      "sources": [
+        [
+          "33320",
+          "dwp"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "dwp",
+      "line": "35000",
+      "rank": "1",
+      "sources": [
+        [
+          "35000",
+          "dwp"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "dwp",
+      "line": "32000",
+      "rank": "3",
+      "sources": [
+        [
+          "32002",
+          "dwp"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "dwp",
+      "line": "33530",
+      "rank": "2",
+      "sources": [
+        [
+          "33531",
+          "dwp"
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "common",
+      "line": "70002",
+      "rank": "1",
+      "sources": [
+        [
+          "70002",
+          ""
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "common",
+      "line": "70501",
+      "rank": "3",
+      "sources": [
+        [
+          "70503",
+          ""
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "common",
+      "line": "70801",
+      "rank": "2",
+      "sources": [
+        [
+          "70802",
+          ""
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "common",
+      "line": "70401",
+      "rank": "4",
+      "sources": [
+        [
+          "70404",
+          ""
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "common",
+      "line": "70201",
+      "rank": "4",
+      "sources": [
+        [
+          "70204",
+          ""
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "common",
+      "line": "70401",
+      "rank": "2",
+      "sources": [
+        [
+          "70402",
+          ""
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "common",
+      "line": "70601",
+      "rank": "4",
+      "sources": [
+        [
+          "70604",
+          ""
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "common",
+      "line": "70101",
+      "rank": "5",
+      "sources": [
+        [
+          "70105",
+          ""
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "common",
+      "line": "70201",
+      "rank": "2",
+      "sources": [
+        [
+          "70202",
+          ""
+        ]
+      ],
+      "ok": true
+    },
+    {
+      "group": "pending",
+      "line": "41601",
+      "rank": "1",
+      "sources": [
+        [
+          "41601",
+          ""
+        ]
+      ],
+      "ok": true,
+      "pending_reason": "missing_weapon_label"
+    },
+    {
+      "group": "pending",
+      "line": "40801",
+      "rank": "4",
+      "sources": [
+        [
+          "40804",
+          ""
+        ]
+      ],
+      "ok": true,
+      "pending_reason": "missing_weapon_label"
+    },
+    {
+      "group": "pending",
+      "line": "40201",
+      "rank": "3",
+      "sources": [
+        [
+          "40203",
+          ""
+        ]
+      ],
+      "ok": true,
+      "pending_reason": "missing_weapon_label"
+    },
+    {
+      "group": "pending",
+      "line": "40901",
+      "rank": "4",
+      "sources": [
+        [
+          "40904",
+          ""
+        ]
+      ],
+      "ok": true,
+      "pending_reason": "missing_weapon_label"
+    },
+    {
+      "group": "pending",
+      "line": "25508",
+      "rank": "1",
+      "sources": [
+        [
+          "25508",
+          ""
+        ]
+      ],
+      "ok": true,
+      "pending_reason": "missing_weapon_label"
+    },
+    {
+      "group": "pending",
+      "line": "50101",
+      "rank": "1",
+      "sources": [
+        [
+          "50100",
+          ""
+        ]
+      ],
+      "ok": true,
+      "pending_reason": "missing_weapon_label"
+    },
+    {
+      "group": "pending",
+      "line": "41601",
+      "rank": "2",
+      "sources": [
+        [
+          "41602",
+          ""
+        ]
+      ],
+      "ok": true,
+      "pending_reason": "missing_weapon_label"
+    },
+    {
+      "group": "pending",
+      "line": "25506",
+      "rank": "1",
+      "sources": [
+        [
+          "25506",
+          ""
+        ]
+      ],
+      "ok": true,
+      "pending_reason": "missing_weapon_label"
+    },
+    {
+      "group": "pending",
+      "line": "54500",
+      "rank": "2",
+      "sources": [
+        [
+          "54501",
+          ""
+        ]
+      ],
+      "ok": true,
+      "pending_reason": "missing_weapon_label"
+    }
+  ],
+  "runtime": [
+    {
+      "weapon": "1hs",
+      "skill": "S_11601",
+      "rank": "3"
+    },
+    {
+      "weapon": "1hs",
+      "skill": "S_12100",
+      "rank": "2"
+    },
+    {
+      "weapon": "1hs",
+      "skill": "S_10801",
+      "rank": "4"
+    },
+    {
+      "weapon": "1hs",
+      "skill": "S_11001",
+      "rank": "1"
+    },
+    {
+      "weapon": "1hb",
+      "skill": "S_10901",
+      "rank": "3"
+    },
+    {
+      "weapon": "1hb",
+      "skill": "S_11001",
+      "rank": "3"
+    },
+    {
+      "weapon": "1hb",
+      "skill": "S_10801",
+      "rank": "5"
+    },
+    {
+      "weapon": "1hb",
+      "skill": "S_11601",
+      "rank": "2"
+    }
+  ],
+  "buffs": [
+    {
+      "weapon": "1hs",
+      "rank": 3
+    },
+    {
+      "weapon": "1hb",
+      "rank": 1
+    }
+  ]
+}

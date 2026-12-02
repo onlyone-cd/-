@@ -1,0 +1,22 @@
+[Unit]
+Description=Yuanlie internal 3D playtest server
+After=network.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=yuanlie-play
+StateDirectoryMode=0700
+WorkingDirectory=/opt/yuanlie-play/app
+Environment=HOME=/var/lib/yuanlie-play
+EnvironmentFile=/opt/yuanlie-play/private/roles.env
+ExecStart=/opt/yuanlie-d1/bin/godot --headless --max-fps 120 --path /opt/yuanlie-play/app -- --b2-network --b2-world --b2-normal --c1-tutorial --c3-storage --playable --b0-socket server 38144 /var/lib/yuanlie-play/assets.json ${YUANLIE_TEST_KEY_A} ${YUANLIE_TEST_KEY_B}
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+CPUAccounting=true
+MemoryAccounting=true
+
+[Install]
+WantedBy=multi-user.target

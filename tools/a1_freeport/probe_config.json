@@ -1,0 +1,27 @@
+{
+  "zone_id": "Z_0003",
+  "field_id": "F_0003_01",
+  "source_scene": "Ingen_Freeport.zone.xml",
+  "source_units_per_meter": 100,
+  "origin_source": [
+    50000,
+    64000,
+    0
+  ],
+  "grid_crop": [
+    240,
+    68,
+    400,
+    164
+  ],
+  "walk_grid_column": 321,
+  "walk_grid_rows": [
+    88,
+    120
+  ],
+  "seam_grid_row": 103,
+  "shared_collision_bounds": [-115, -27, 106, 83],
+  "gate_name": "ingen_freeport_gate01.scene_003",
+  "bridge_name": "ingen_rguild_bridge_gh01.max",
+  "smith_spawn": "3021"
+}

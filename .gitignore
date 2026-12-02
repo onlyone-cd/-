@@ -1,11 +1,69 @@
+# 《渊猎》仓库排除规则
+#
+# 原则：入库的是「人写的」——源码、文档、配置、设计源图、验收记录。
+#      不入库的是「机器生成的」——转换产物、导入缓存、日志、实机截图、数据库导出。
+#      生成物都能由脚本重建，重建方法见 AGENTS.md 与《技术执行与故障恢复手册》。
+#      完整说明见 仓库说明.md
+
+# ---------- 引擎与语言缓存 ----------
+**/.godot/
+.godot/
+__pycache__/
+*.pyc
+*.pyo
+
+# ---------- 日志与临时 ----------
+*.log
+_trash/
+proto/
+.tmp_npc_audit/
+
+# ---------- 大体积转换产物（可重建，见技术手册） ----------
+/.local/raiderz_conversion/
+/.local/ember_map/
+/.local/ember_terrain3d/
+/.local/gameplay_source_catalog/
+
+# ---------- 奇兵维护报表与大表导出（约 2.8G，可重建） ----------
+/outputs/raiderz-maintenance-20261129/
+/outputs/raiderz-attributes-20261130/
+/outputs/raiderz-equipment-styles/
+
+# ---------- 实机截图与导出的对照大图（保留在本地，结论已写入 证据/*.md） ----------
+/.local/*.png
+/.local/*.jpg
+/outputs/**/*.png
+/outputs/**/*.jpg
+/outputs/**/*.jpeg
+
+# ---------- 数据库与大体积导出 ----------
+*.sqlite
+*.sqlite3
+/outputs/**/*.ndjson
+/outputs/**/*.jsonl
+/outputs/**/明细/*.csv
+
+# ---------- 历史遗留（保留原规则） ----------
 # Godot 缓存与导入产物
 godot/.godot/
 
 # 调试截图与临时文件
 godot/_shot.png
 godot/_shot.png.import
-proto/
-_trash/
+godot/_shot*.png
+godot/_shot*.png.import
 
-# 日志
-*.log
+# 旧项目NPC解包评估样张与联系表，仅限本地查看
+# 未获发行授权的旧页游地图；仅由本地导入脚本生成
+godot/assets/internal_maps/
+# 来源授权未确认的八方向角色试用素材
+godot/assets/units/eight_dir/
+# 《刀剑无双》固定NPC解包帧，仅限本地原型，由导入脚本重建
+godot/assets/npcs/legacy_fixed/
+# 未获授权的怪物动作候选源库；由构建脚本从下载目录重建
+godot/source_assets/monster_candidates/
+
+# 三套UE资源合并的隔离Godot 3D样板；源资源与转换缓存不入库
+world3d_prototype/.godot/
+world3d_prototype/imported_sources/
+world3d_prototype/_shot.png

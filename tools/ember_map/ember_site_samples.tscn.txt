@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://ember_site_graybox.tscn" id="1"]
+[ext_resource type="PackedScene" path="res://site_samples/gatehouse/gatehouse.dae" id="2"]
+[ext_resource type="Mesh" path="res://site_samples/house/House.obj" id="3"]
+
+[node name="EmberSiteSamples" instance=ExtResource("1")]
+
+[node name="SampleModels" type="Node3D" parent="."]
+
+[node name="MedievalGatehouse" parent="SampleModels" instance=ExtResource("2")]
+position = Vector3(250, 30, 121)
+scale = Vector3(0.85, 0.85, 0.85)
+
+[node name="SmallOldHouse" type="MeshInstance3D" parent="SampleModels"]
+position = Vector3(235, 20, 249)
+rotation = Vector3(0, -1.5707963, 0)
+mesh = ExtResource("3")

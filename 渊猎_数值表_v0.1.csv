@@ -1,0 +1,106 @@
+id,category,name,test_value,source_value,unit,status,note,formal_value
+char_hp,角色,生命上限,300,,点,test,首版固定属性,
+char_atk,角色,基础攻击力,40,,点,test,,
+char_def,角色,防御力,20,,点,test,,
+char_move_speed,角色,本机玩家奔跑全速,5.5,,米/秒,test,本机单双端样板移动基准,
+char_stamina,角色,耐力上限,100,,点,test,首版可不实现消耗,
+atk_windup,动作,普攻前摇,0.20,,秒,test,准备窗口,
+atk_active,动作,普攻判定窗口,0.12,,秒,test,命中窗口,
+atk_recovery,动作,普攻收招,0.30,,秒,test,不可取消,
+atk_cancel_window,动作,收招可取消窗口,0.10,,秒,test,闪避可打断的最后一段,
+atk_hit_count,动作,单次攻击判定次数,1,,次,test,防止一次挥砍多次结算,
+dodge_iframe,动作,闪避无敌帧,0.30,,秒,test,,
+dodge_cooldown,动作,闪避冷却,0.60,,秒,test,,
+block_reduce,动作,格挡减伤比例,0.60,,比例,test,0到1,
+monster_hp_normal,怪物,普通怪生命,400,4100,点,test,旧专项使用测试值；统一主试玩读取 NPC 118007 的原生命,
+monster_atk_normal,怪物,普通怪攻击,35,444,点,test,旧专项使用测试值；统一主试玩原区间 444–491,
+hunt_monster_size_multiplier,怪物,历史专项怪物尺寸倍率,0.5,,倍,test,历史入口统一缩放模型和碰撞几何,
+monster_windup,怪物,攻击预警时长,0.80,,秒,test,需明显可读,
+monster_respawn,怪物,普通怪刷新,30,,秒,test,,
+monster_hp_elite,怪物,精英生命,2000,76140,点,test,旧专项使用测试值；统一主试玩读取 NPC 111034 的默认形态,
+monster_atk_elite,怪物,精英攻击,55,741,点,test,旧专项使用测试值；统一主试玩原区间 741–819,
+bpart_threshold_horn,部位,精英角破坏阈值,300,,累计伤害,test,同一实例只结算一次,
+drop_normal_count,掉落,普通怪材料数量下限,1,,个,test,,
+drop_normal_count_max,掉落,普通怪材料数量上限,2,,个,test,,
+drop_bpart_count,掉落,部位破坏材料数量,1,,个,test,与死亡掉落分开来源,
+drop_chance_rare,掉落,稀有材料概率,0.15,,比例,test,首版可设0以稳定验收,
+recipe_material_a,配方,必成配方材料A数量,3,,个,test,本区可取得,
+recipe_material_b,配方,必成配方材料B数量,1,,个,test,需破坏部位取得,
+recipe_cost,配方,制作费用,500,,金币,test,,
+craft_start_gold,配方,工匠专项起始金币,600,,金币,test,联机验收发放,
+smith_interact_radius,配方,工匠交互半径,4,,米,test,保留已验证的街面接近点,
+craft_inventory_slots,配方,工匠专项背包格数,8,,格,test,材料按物品堆叠且成品单独占格,
+equip_atk_bonus,成品,目标装备攻击加成,15,,点,test,穿戴后可与面板核对,
+equip_def_bonus,成品,目标装备防御加成,8,,点,test,,
+quest_reward_gold,任务,教学任务奖励金币,200,,金币,test,,
+plains_107081_required_level,任务,泰雷斯原任务接取魔躯总重数,7,7,重,test,源角色等级 7 对应总第 7 重,
+plains_107081_reward_gold,任务,泰雷斯原任务交付金币,972,972,金币,test,源银币 972 对应 972 试玩金币,
+copper_mine_recovery_seconds,采集,本机铜矿脉恢复时间,20,,秒,test,仅当前试玩会话,
+growth_sword_rank1_mastery,成长,试炼斩一阶熟练度要求,10,,点,test,单人样板,
+growth_weapon_mastery_per_hit,成长,每次有效攻击增加对应武器熟练度,1,,点,test,单人样板,
+growth_common_xp_required,成长,学习一个通用技能阶所需共用经验,20,,点,test,单人样板,
+growth_common_xp_per_kill,成长,有效参与单次击杀获得通用经验,10,,点,test,单人样板,
+growth_live_common_xp_required,成长,学习一个通用技能阶所需共用经验,,,点,formal,原 20 点乘一万,200000
+growth_live_weapon_mastery_per_rank,成长,武器技能每目标阶熟练度乘数,,,点,formal,目标阶数乘此数值,50000
+growth_live_kill_points_per_monster_level,成长,每级怪物的击杀成长点,,,点,formal,原等级每级增加10点且10级给100点,10
+growth_live_kill_points_cap,成长,单次击杀的成长点上限,,,点,formal,武器熟练度和通用经验分别获得此额度,500
+growth_live_weapon_book_drop_max,成长,白色武器技能书最高掉率,,,%,formal,单次击杀对应类别的上限,2
+growth_live_common_book_drop_max,成长,白色通用技能书最高掉率,,,%,formal,单次击杀对应类别的上限,0.1
+growth_live_book_quality_decay,成长,阶书每升一个品质的掉率倍率,,,倍,formal,白绿蓝紫橙依次应用,0.5
+growth_sword_rank1_attack,成长,淬血一重攻击增加,4,,点,test,单人样板,
+growth_sword_rank1_ratio,成长,试炼斩伤害倍率,1.25,,倍,test,暂用近战样板攻击动画和判定窗口,
+growth_sword_rank1_cooldown,成长,试炼斩冷却,3,,秒,test,单人样板,
+sword_basic_101001_apply_ratio,战斗,单手剑普攻第一段,,0.9,倍,source,美服服务端 talent.xml:908 动态导出至统一试玩,
+sword_basic_101002_apply_ratio,战斗,单手剑普攻第二段,,1,倍,source,美服服务端 talent.xml:909 动态导出至统一试玩,
+sword_basic_101003_apply_ratio,战斗,单手剑普攻第三段,,1.2,倍,source,美服服务端 talent.xml:910 动态导出至统一试玩,
+sword_basic_101004_apply_ratio,战斗,单手剑普攻第四段,,1,倍,source,美服服务端 talent.xml:911 动态导出至统一试玩,
+sword_basic_101005_apply_ratio,战斗,单手剑普攻第五段,,1.5,倍,source,美服服务端 talent.xml:912 动态导出至统一试玩,
+growth_bow_rank1_mastery,成长,连射一阶熟练度要求,10,,点,test,单人样板,
+growth_bow_reach,战斗,弓射程,16,,米,test,单人样板,
+growth_bow_speed,战斗,箭矢速度,18,,米每秒,test,单人样板,
+growth_bow_skill_ratio,战斗,连射单箭伤害倍率,0.75,,倍,test,单人样板,
+growth_bow_skill_gap,战斗,连射间隔,0.10,,秒,test,单人样板,
+growth_bow_skill_cooldown,战斗,连射冷却,4,,秒,test,单人样板,
+growth_weapon_switch_cooldown,战斗,切换武器冷却,2,,秒,test,收招完成后允许切换,
+growth_trial_breakthrough_attack,成长,首次突破攻击增量,8,,点,test,单人样板 普通升重增量为4,
+growth_trial_passive_defense,成长,坚韧每阶附加防御,1,,点,test,通用被动 样板,
+growth_trial_inventory_slots,成长,突破样板背包格数,24,,格,test,集中掉书验收,
+growth_trial_extra_mastery,成长,后续武器技能阶熟练度要求,10,,点,test,临时门槛,
+growth_trial_rank_ratio_step,成长,武器招式每升一阶追加倍率,0.05,,倍,test,在一阶倍率上累加,
+growth_flow_sword_rank_step,成长,流派试玩剑招每阶倍率增量,0.35,,倍,test,一阶沿用试炼斩样板。正式逐阶接原招倍率冷却耐力及触发条件,
+growth_flow_bow_rank_step,成长,流派试玩弓招每阶倍率增量,0.15,,倍,test,流派试玩回归。正式逐阶接原招倍率冷却耐力及触发条件,
+growth_base_hp,成长,魔躯零重空装生命,,,点,formal,玩家确认的基础生命,300
+growth_base_attribute,成长,魔躯零重空装四维单项,,,点,formal,力量敏捷智力体质共用起点,50
+growth_attribute_per_level,成长,魔躯四维单项逐重增量,,,点,formal,从首次增加重数起每重增加,1
+growth_first_attribute_level,成长,魔躯四维首次增加重数,,,重,formal,零重和一重的四维起点相同,2
+growth_flow_hp_per_level,成长,魔躯逐重基础生命增量,,,点,formal,魔躯体质带来的生命包含在逐重生命内,18
+growth_flow_hp_per_breakthrough,成长,魔躯突破额外生命,,,点,formal,总第11重起跨大境界时另加,20
+growth_flow_toughness_per_rank,成长,流派试玩坚韧每阶额外物理减伤,0.01,,比例,test,乘护甲结算系数并保留承伤下限,
+growth_book_recycle_yield,成长,分解一本重复阶书所得碎片,2,,个,test,单人样板,
+growth_book_compose_cost,成长,指定合成一本阶书所需碎片,4,,个,test,单人样板,
+bow_project_rapid,弓技候选,连射整招倍率,1.50/1.80/2.10/2.40,1.4/1.5/1.6/1.7,倍,test,保留现有样板双箭与每阶增量,
+bow_project_bleed,弓技候选,出血箭整招倍率,1.4/1.5/1.6/1.7/1.8,1.4/1.5/1.6/1.7/1.8,倍,test,原表倍率作为直伤与持续伤害合计,
+bow_project_pierce,弓技候选,穿透箭整招倍率,1.4/1.5/1.6/1.7/1.8,1.4/1.5/1.6/1.7/1.8,倍,test,最多三目标按顺序分配,
+bow_project_snare,弓技候选,缚足射击整招倍率,1.4/1.5/1.6/1.7/1.8,1.4/1.5/1.6/1.7/1.8,倍,test,减速作为项目候选,
+bow_project_gust,弓技候选,疾风射击整招倍率,1.9/2.05/2.20/2.35/2.50,1.4/1.5/1.6/1.7/1.8,倍,test,参考连射的总倍率与爆发定位提高预算,
+bow_project_scatter,弓技候选,散射整招倍率,1.4/1.5/1.6,1.4/1.5/1.6,倍,test,整招预算均分三支扇形箭,
+bow_project_bleed_weights,弓技候选,出血箭直伤与三跳比例,0.70/0.10/0.10/0.10,,比例,test,命中后每秒一跳,
+bow_project_pierce_weights,弓技候选,穿透箭各目标伤害权重,0.70/0.20/0.10,,比例,test,按飞行顺序,
+bow_project_snare_rates,弓技候选,缚足射击各阶减速,0.20/0.25/0.30/0.35/0.40,,比例,test,持续三秒,
+bow_project_snare_seconds,弓技候选,缚足射击持续,3,,秒,test,,
+bow_project_gust_cooldown,弓技候选,疾风射击冷却,12,5,秒,test,爆发招式按项目延长,
+bow_project_scatter_reach,弓技候选,散射距离,8,,米,test,近距离扇面,
+bow_project_scatter_angle,弓技候选,散射侧箭偏角,12,,度,test,左右各一支,
+bow_project_shot_gap,弓技候选,连射与疾风射击间隔,0.10,,秒,test,沿用当前连射间隔,
+hunt_size_normal,怪物,猎场普通怪体型倍率,,,倍,formal,乘原版体型并包含泰雷斯苔蜘蛛,0.5
+hunt_regional_aggro_radius,怪物,泰雷斯区域怪警戒距离,,,米,formal,有视线时主动进入战斗,4
+hunt_starter_wolf_hp,怪物,幼灰狼生命,,,点,formal,零重猎区入口,180
+hunt_starter_wolf_damage_min,怪物,幼灰狼单次攻击下限,,,点,formal,零重猎区入口,25
+hunt_starter_wolf_damage_max,怪物,幼灰狼单次攻击上限,,,点,formal,零重猎区入口,29
+hunt_starter_goblin_hp,怪物,伦戈特斥候生命,,,点,formal,零重猎区,230
+hunt_starter_tree_hp,怪物,幼树精生命,,,点,formal,零重猎区,250
+hunt_starter_damage_min,怪物,开荒怪单次攻击下限,,,点,formal,项目开荒档,29
+hunt_starter_damage_max,怪物,开荒怪单次攻击上限,,,点,formal,项目开荒档,33
+hunt_starter_armor,怪物,开荒怪物理与法术护甲,,,点,formal,项目开荒档,15
+hunt_size_elite,怪物,猎场体型倍率,,,倍,formal,乘原版体型,0.3
+hunt_size_boss,怪物,猎场体型倍率,,,倍,formal,乘原版体型,0.4

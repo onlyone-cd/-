@@ -1,0 +1,13 @@
+config_version=5
+
+[application]
+config/name="渊猎 · 烬石边城灰盒"
+run/main_scene="res://world.tscn"
+
+[display]
+window/size/viewport_width=1100
+window/size/viewport_height=700
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"

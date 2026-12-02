@@ -1,0 +1,20 @@
+[
+  {
+    "recipe_id": "R_92000001",
+    "item_id": "I_60810600",
+    "template_recipe_id": "R_60810400",
+    "npc_id": "N_003003"
+  },
+  {
+    "recipe_id": "R_92000002",
+    "item_id": "I_62010600",
+    "template_recipe_id": "R_62010400",
+    "npc_id": "N_003003"
+  },
+  {
+    "recipe_id": "R_92000003",
+    "item_id": "I_62710600",
+    "template_recipe_id": "R_62710300",
+    "npc_id": "N_003003"
+  }
+]
